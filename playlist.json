@@ -39,6 +39,16 @@
             "intro_start": "00:01:07",
             "intro_end": "00:01:50",
             "duration": "00:36:06"
+          },
+          {
+            "episode": 2,
+            "video_url": "https://stream.mux.com/3gD00ty02aG283Qyk4HnClyM3uKzxOtvS021sJsj73D5TQ.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/shta1.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "",
+            "intro_end": "",
+            "duration": ""
           }
         ]
       }
