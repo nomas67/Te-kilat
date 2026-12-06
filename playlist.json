@@ -1,5 +1,30 @@
 [
   {
+    "id": "item-1796590766421-6r35k",
+    "type": "series",
+    "title": "شارع الأعشى",
+    "description": "تدور أحداث المسلسل في منتصف السبعينيات، في حارة شعبية يُطلق عليها اسم (الأعشى)، حيث تعكس الأحداث التطورات والتغييرات التي طرأت على المجتمع السعودي، من خلال قصة الشقيقتين (عزيزة وعواطف) اللتين تعيشا حياة الحب والطموح والتمرد في ظل مجتمع محافظ، وحياة محكمة بالتقاليد والعرف، لتنشأ بينهما وبين ابنتي جارتهما وضحة صداقة عتيقة يسعن فيها لتحقيق كل ما حلمن به.",
+    "poster": "https://files.catbox.moe/alduqw.jpg",
+    "backdrop": "https://files.catbox.moe/9caqwx.jpg",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "episode": 1,
+            "video_url": "www.google.xcom",
+            "subtitle_url": "",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "",
+            "intro_end": "",
+            "duration": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "item-1786012402529-ftzbe",
     "type": "movie",
     "title": "Extraction",
