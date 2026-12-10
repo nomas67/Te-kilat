@@ -3567,8 +3567,8 @@
           },
           {
             "episode": 6,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/alkalifa41.m3u8",
-            "subtitle_url": "",
+            "video_url": "https://stream.mux.com/W002V401p62Jcqyd2n6pG019BTQWabyCTrMUjbBYfSsnJc.m3u8",
+            "subtitle_url": "https://raw.githubusercontent.com/nomas67/Te-kilat/refs/heads/main/alkalifa41.srt",
             "image_url": "",
             "audio_url": "",
             "intro_start": "",
@@ -3577,7 +3577,7 @@
           },
           {
             "episode": 7,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/alkalifa42.m3u8",
+            "video_url": "https://stream.mux.com/yGU4Gj00hmT3dTMgcwowL029dbvKIgXAqC1WqcKKRdIR8.m3u8",
             "subtitle_url": "https://raw.githubusercontent.com/nomas67/Te-kilat/refs/heads/main/alkalifa42.srt",
             "image_url": "",
             "audio_url": "",
