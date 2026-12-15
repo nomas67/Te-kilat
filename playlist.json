@@ -2363,7 +2363,7 @@
           {
             "episode": 1,
             "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/53124/53123.m3u8",
-            "subtitle_url": "",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/49.srt",
             "image_url": "",
             "audio_url": "",
             "intro_start": "00:02:33",
