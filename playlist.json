@@ -2379,6 +2379,16 @@
             "intro_start": "00:00:00",
             "intro_end": "00:01:30",
             "duration": ""
+          },
+          {
+            "episode": 3,
+            "video_url": "https://cms-tabii-public-video.tabii.com/vod/izleMigrations/10439553/10439553_1080p.mp4",
+            "subtitle_url": "",
+            "image_url": "",
+            "audio_url": "https://cms-tabii-public-video.tabii.com/vod/izleMigrations/10439553/10439553_aac.mp4",
+            "intro_start": "",
+            "intro_end": "",
+            "duration": ""
           }
         ]
       }
