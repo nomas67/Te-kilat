@@ -2369,6 +2369,16 @@
             "intro_start": "00:02:33",
             "intro_end": "00:04:02",
             "duration": ""
+          },
+          {
+            "episode": 2,
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/117003/115551.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/50.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
           }
         ]
       }
