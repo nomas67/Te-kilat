@@ -2399,6 +2399,236 @@
             "intro_start": "00:00:00",
             "intro_end": "00:01:30",
             "duration": ""
+          },
+          {
+            "episode": 5,
+            "video_url": "https://cms-tabii-public-video.tabii.com/int/m/46c6a457-c904-4b4f-9387-3fe74e1a5b15/master1080p.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/53.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 6,
+            "video_url": "https://cms-tabii-public-video.tabii.com/int/m/351fc0d7-072e-40b2-a104-02371df27f44/master1080p.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/54.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 7,
+            "video_url": "https://cms-tabii-public-video.tabii.com/int/m/c958651d-4670-44e5-89da-ce2b5d50aed5/master1080p.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/55.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 8,
+            "video_url": "https://cms-tabii-public-video.tabii.com/int/m/5f43e474-e712-4b03-8752-184f54a4a0f7/master1080p.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/56.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 9,
+            "video_url": "https://cms-tabii-public-video.tabii.com/int/m/a0811263-81dd-4bdf-b81d-d093107c083e/master1080p.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/57.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 10,
+            "video_url": "https://cms-tabii-public-video.tabii.com/int/m/f07e16c4-d684-4184-b9d2-de7146119444/master1080p.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/58.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 11,
+            "video_url": "https://cms-tabii-public-video.tabii.com/int/m/7737a77f-a4bf-4142-88d4-61b403ade5a5/master1080p.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/59.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 12,
+            "video_url": "https://cms-tabii-public-video.tabii.com/int/m/a40e92a6-6f65-4aff-99cc-64bef0744688/master1080p.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/60.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 13,
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/157493/157492.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/61.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 14,
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/157438/157437.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/62.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 15,
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/157379/157378.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/63.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 16,
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/157344/157343.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/64.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 17,
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/157309/157308.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/65.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 18,
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/157281/157280.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/66.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 19,
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/157253/157252.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/67.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 20,
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/157225/157224.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/68.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 21,
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/157176/157175.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/69.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 22,
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/157141/157140.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/70.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 23,
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/157106/157105.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/71.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 24,
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/166663/166662.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/72.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 25,
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/166663/166662.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/73.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 26,
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/166516/166515.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/74.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
+          },
+          {
+            "episode": 27,
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/174705/174702.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/75.srt",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "00:00:00",
+            "intro_end": "00:01:30",
+            "duration": ""
           }
         ]
       }
