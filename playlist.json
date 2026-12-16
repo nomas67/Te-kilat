@@ -2382,10 +2382,20 @@
           },
           {
             "episode": 3,
-            "video_url": "https://cms-tabii-public-video.tabii.com/vod/izleMigrations/10439553/10439553_1080p.mp4",
-            "subtitle_url": "https://files.catbox.moe/sr2fel.srt",
+            "video_url": "https://cms-tabii-public-video.tabii.com/int/m/0287aeb8-bd0c-4483-b9c4-4ba9ab45b0d2/master1080p.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/51.srt",
             "image_url": "",
             "audio_url": "https://cms-tabii-public-video.tabii.com/vod/izleMigrations/10439553/10439553_aac.mp4",
+            "intro_start": "",
+            "intro_end": "",
+            "duration": ""
+          },
+          {
+            "episode": 4,
+            "video_url": "https://cms-tabii-public-video.tabii.com/int/m/fdb06acb-6a33-4037-85d7-8d879aa8e7c9/master1080p.m3u8",
+            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/52.srt",
+            "image_url": "",
+            "audio_url": "",
             "intro_start": "",
             "intro_end": "",
             "duration": ""
