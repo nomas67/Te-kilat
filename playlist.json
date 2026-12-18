@@ -4548,7 +4548,7 @@
           {
             "episode": 1,
             "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/566773/566772.m3u8",
-            "subtitle_url": "https://cms-tabii-public-video.tabii.com/vod/1f0a8623-0ea8-620f-93ff-99f6d7d4e389/V1/subtitles/ar/27034_7_02.vtt",
+            "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
             "intro_start": "",
@@ -4557,8 +4557,8 @@
           },
           {
             "episode": 2,
-            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/569996/569995.m3u8https://eu1.tabii.com/apigateway/pbr/v1/media/569996/569995.m3u8",
-            "subtitle_url": "https://cms-tabii-public-video.tabii.com/vod/1f1a773c-862f-6cd7-8017-2a90a1254c5a/V0/subtitles/ar/TRT_VoD_TASACAK_BU_DENIZ_S01E002_ARA_SUB_MAIN_YAYIN.vtt",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/569996/569995.m3u8",
+            "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
             "intro_start": "",
@@ -4567,7 +4567,7 @@
           },
           {
             "episode": 3,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz3.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/572264/572263.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4577,7 +4577,7 @@
           },
           {
             "episode": 4,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz4.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/575512/575511.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4587,7 +4587,7 @@
           },
           {
             "episode": 5,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz5.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/577903/577900.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4597,7 +4597,7 @@
           },
           {
             "episode": 6,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz6.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/580861/580860.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4607,7 +4607,7 @@
           },
           {
             "episode": 7,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz7.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/583912/583911.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4617,7 +4617,7 @@
           },
           {
             "episode": 8,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz8.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/586521/586518.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4627,7 +4627,7 @@
           },
           {
             "episode": 9,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz9.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/588979/588978.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4637,7 +4637,7 @@
           },
           {
             "episode": 10,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz10.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/592107/592106.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4647,7 +4647,7 @@
           },
           {
             "episode": 11,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz11.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/595406/595404.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4657,7 +4657,7 @@
           },
           {
             "episode": 12,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz12.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/599744/599743.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4667,7 +4667,7 @@
           },
           {
             "episode": 13,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz13.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/604479/604476.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4677,7 +4677,7 @@
           },
           {
             "episode": 14,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz14.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/607208/607206.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4687,7 +4687,7 @@
           },
           {
             "episode": 15,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz15.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/612239/612238.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4697,7 +4697,7 @@
           },
           {
             "episode": 16,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz16.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/613390/613387.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4707,7 +4707,7 @@
           },
           {
             "episode": 17,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz17.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/615120/615118.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4717,7 +4717,7 @@
           },
           {
             "episode": 18,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz18.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/616745/635755.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4727,7 +4727,7 @@
           },
           {
             "episode": 19,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz19.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/618986/635761.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4737,7 +4737,7 @@
           },
           {
             "episode": 20,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz20.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/624115/635766.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4747,7 +4747,7 @@
           },
           {
             "episode": 21,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz21.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/627497/627495.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4757,7 +4757,7 @@
           },
           {
             "episode": 22,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz22.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/630450/680478.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4767,7 +4767,7 @@
           },
           {
             "episode": 23,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz23.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/632039/632038.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4777,7 +4777,7 @@
           },
           {
             "episode": 24,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz24.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/634347/634344.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4787,7 +4787,7 @@
           },
           {
             "episode": 25,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz25.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/638726/638725.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4797,7 +4797,7 @@
           },
           {
             "episode": 26,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz26.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/642959/642958.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4807,7 +4807,7 @@
           },
           {
             "episode": 27,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz27.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/645851/645850.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4817,7 +4817,7 @@
           },
           {
             "episode": 28,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz28.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/648251/648250.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4827,7 +4827,7 @@
           },
           {
             "episode": 29,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz29.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/650435/650434.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4837,7 +4837,7 @@
           },
           {
             "episode": 30,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz30.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/650638/650636.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
@@ -4847,7 +4847,7 @@
           },
           {
             "episode": 31,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz31.m3u8",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/653404/653401.m3u8",
             "subtitle_url": "",
             "image_url": "",
             "audio_url": "",
