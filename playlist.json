@@ -4547,8 +4547,8 @@
         "episodes": [
           {
             "episode": 1,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/baharsiafiz.m3u8",
-            "subtitle_url": "",
+            "video_url": "https://eu1.tabii.com/apigateway/pbr/v1/media/566773/566772.m3u8",
+            "subtitle_url": "https://cms-tabii-public-video.tabii.com/vod/1f0a8623-0ea8-620f-93ff-99f6d7d4e389/V1/subtitles/tr/27034_1_01.vtt",
             "image_url": "",
             "audio_url": "",
             "intro_start": "",
