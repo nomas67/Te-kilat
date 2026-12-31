@@ -1,0 +1,1672 @@
+﻿1
+00:00:10,720 --> 00:00:12,238
+Request 741.
+
+2
+00:00:12,452 --> 00:00:13,492
+Farul Tezkan.
+
+3
+00:00:13,627 --> 00:00:14,846
+65 years old.
+
+4
+00:00:15,195 --> 00:00:17,128
+Known occupation is contracting.
+
+5
+00:00:17,306 --> 00:00:21,210
+Reason for request: Fraud, theft of people's rights...
+
+6
+00:00:21,291 --> 00:00:23,486
+...constant mistreatment of his employees...
+
+7
+00:00:23,579 --> 00:00:25,654
+...extortion and document forgery.
+
+8
+00:00:26,032 --> 00:00:28,247
+His routine: Every three months at his private office...
+
+9
+00:00:28,328 --> 00:00:32,224
+...he gets his hair dyed by D. A., who works at Karakash Beauty Center...
+
+10
+00:00:32,411 --> 00:00:33,722
+...followed by a massage.
+
+11
+00:00:33,806 --> 00:00:37,775
+Every Thursday at 10:30 at a well-known restaurant in Beykoz...
+
+12
+00:00:37,856 --> 00:00:41,428
+...he sits with three of his well-known businessman friends...
+
+13
+00:00:41,509 --> 00:00:43,442
+...to eat and talk nonsense for an hour and a half.
+
+14
+00:00:43,919 --> 00:00:45,459
+Because his wife forbids him at home...
+
+15
+00:00:45,540 --> 00:00:49,615
+...on Mondays, Wednesdays, and Fridays between 10:00 and 11:00...
+
+16
+00:00:49,696 --> 00:00:52,360
+...in the Karaköy tunnel on the way home...
+
+17
+00:00:52,440 --> 00:00:55,241
+...he stops his armored car with his two bodyguards...
+
+18
+00:00:55,322 --> 00:00:57,602
+...and eats shirdan alone inside the car.
+
+19
+00:00:58,676 --> 00:01:00,426
+Utku Software Company has been contacted...
+
+20
+00:01:00,507 --> 00:01:03,379
+...visual and auditory sterilization has been planned...
+
+21
+00:01:03,460 --> 00:01:05,143
+...information has been transferred to the company.
+
+22
+00:01:05,948 --> 00:01:10,245
+Planned completion date for request: March 6, 2024.
+
+23
+00:01:29,611 --> 00:01:33,419
+♪ They say man is born innocent ♪
+
+24
+00:01:35,957 --> 00:01:39,640
+♪ Becomes a child, dreams dreams ♪
+
+25
+00:01:40,825 --> 00:01:44,040
+♪ When he grows up and matures ♪
+
+26
+00:01:45,422 --> 00:01:49,125
+♪ One day he becomes guilty ♪
+
+27
+00:01:50,110 --> 00:01:53,743
+♪ Do not covet more ♪
+
+28
+00:01:55,140 --> 00:01:58,407
+♪ Do not lay a hand on the rights of others ♪
+
+29
+00:01:59,953 --> 00:02:03,152
+♪ If you do not know your limit ♪
+
+30
+00:02:04,752 --> 00:02:08,764
+♪ Justice will be your fate ♪
+
+31
+00:02:09,141 --> 00:02:11,448
+♪ An eye for an eye, a tooth for a tooth ♪
+
+32
+00:02:11,600 --> 00:02:14,036
+♪ Blood for blood, a soul for a soul ♪
+
+33
+00:02:14,346 --> 00:02:16,406
+♪ Surely he will leave tomorrow ♪
+
+34
+00:02:16,780 --> 00:02:19,117
+♪ He who does not learn from stubbornness ♪
+
+35
+00:02:19,290 --> 00:02:21,461
+♪ Surely he will leave tomorrow ♪
+
+36
+00:02:21,542 --> 00:02:23,592
+♪ He who does not refrain from stubbornness ♪
+
+37
+00:02:23,673 --> 00:02:25,947
+♪ An eye for an eye, a tooth for a tooth ♪
+
+38
+00:02:26,028 --> 00:02:28,697
+♪ Blood for blood, a soul for a soul ♪
+
+39
+00:02:28,778 --> 00:02:30,969
+♪ Surely he will leave tomorrow ♪
+
+40
+00:02:31,050 --> 00:02:33,446
+♪ He who does not learn from stubbornness ♪
+
+41
+00:02:33,527 --> 00:02:35,773
+♪ Surely he will leave tomorrow ♪
+
+42
+00:02:35,854 --> 00:02:37,946
+♪ He who does not refrain from stubbornness ♪
+
+43
+00:02:38,259 --> 00:02:40,305
+♪ He who does not refrain from stubbornness ♪
+
+44
+00:02:40,649 --> 00:02:43,797
+♪ He who does not refrain from stubbornness ♪
+
+45
+00:02:45,297 --> 00:02:49,711
+♪ Balance the scales, and pass your judgment ♪
+
+46
+00:02:50,834 --> 00:02:53,365
+♪ Do what is necessary, my son ♪
+
+47
+00:02:53,564 --> 00:02:55,838
+♪ An eye for an eye, a tooth for a tooth ♪
+
+48
+00:02:55,919 --> 00:02:58,588
+♪ Blood for blood, a soul for a soul ♪
+
+49
+00:02:58,728 --> 00:03:00,919
+♪ Surely he will leave tomorrow ♪
+
+50
+00:03:01,000 --> 00:03:03,396
+♪ He who does not learn from stubbornness ♪
+
+51
+00:03:03,516 --> 00:03:05,762
+♪ Surely he will leave tomorrow ♪
+
+52
+00:03:05,883 --> 00:03:07,904
+♪ He who does not refrain from stubbornness ♪
+
+53
+00:03:08,056 --> 00:03:12,563
+♪ He who does not refrain from stubbornness ♪
+
+54
+00:03:30,852 --> 00:03:32,609
+Brother, can you take a look?
+
+55
+00:03:32,700 --> 00:03:35,730
+Brother, I have three tissues left, buy them from me so I can go home.
+
+56
+00:03:36,058 --> 00:03:37,320
+Get out of my face!
+
+57
+00:03:44,897 --> 00:03:45,897
+Get this away!
+
+58
+00:03:46,286 --> 00:03:47,754
+Yes, sir.
+
+59
+00:03:50,635 --> 00:03:51,891
+Get out of here, kid!
+
+60
+00:03:52,050 --> 00:03:54,236
+Come and move it yourself, you camel!
+
+61
+00:03:54,735 --> 00:03:56,124
+We are in trouble!
+
+62
+00:04:00,856 --> 00:04:03,022
+Damn you! Get over here!
+
+63
+00:04:11,850 --> 00:04:14,437
+Go and look at that idiot. We are leaving in a bit.
+
+64
+00:04:14,518 --> 00:04:15,638
+Immediately, sir.
+
+65
+00:04:24,970 --> 00:04:27,633
+- It's not here.
+- Hey you, look around carefully! Find it.
+
+66
+00:04:27,714 --> 00:04:28,845
+Yes, sir.
+
+67
+00:05:31,378 --> 00:05:33,133
+Hello, hello!
+
+68
+00:05:33,472 --> 00:05:36,320
+Emergency! Come to the car's location immediately.
+
+69
+00:05:59,280 --> 00:06:02,166
+Hello! Where are you scoundrels, where are you?
+
+70
+00:06:02,652 --> 00:06:05,320
+Hurry! The glass won't hold much longer.
+
+71
+00:08:04,575 --> 00:08:07,041
+You are insistent on staying alive, aren't you?
+
+72
+00:08:08,861 --> 00:08:10,377
+But the scale doesn't say so.
+
+73
+00:09:52,451 --> 00:09:54,460
+Request 741 completed.
+
+74
+00:10:15,957 --> 00:10:16,957
+Hop!
+
+75
+00:10:17,292 --> 00:10:18,657
+Look, this is the trigger.
+
+76
+00:10:19,629 --> 00:10:22,967
+Once you touch it, the bullet in the barrel will hit the target directly.
+
+77
+00:10:23,048 --> 00:10:24,048
+Do we have a deal?
+
+78
+00:10:24,129 --> 00:10:27,078
+Teacher, this is something wonderful. I swear to God it's wonderful.
+
+79
+00:10:27,159 --> 00:10:30,880
+No offense, but I'm interested in weapons too.
+
+80
+00:10:31,291 --> 00:10:32,320
+Have you ever fired a gun before?
+
+81
+00:10:32,983 --> 00:10:37,360
+Sir, my uncles have houses in the Black Sea highlands.
+
+82
+00:10:37,458 --> 00:10:39,394
+I shot from the balcony two or three times there.
+
+83
+00:10:39,772 --> 00:10:42,651
+Alright, are we shooting today
+or are you visiting your uncles?
+
+84
+00:10:42,925 --> 00:10:43,925
+Pardon?
+
+85
+00:10:44,146 --> 00:10:47,346
+I'm saying, my friend,
+I have a lot of customers outside.
+
+86
+00:10:47,493 --> 00:10:48,803
+Are we going to shoot today?
+
+87
+00:10:49,068 --> 00:10:50,068
+Of course, of course.
+
+88
+00:10:50,520 --> 00:10:51,558
+- Are you ready?
+- Yes.
+
+89
+00:10:51,639 --> 00:10:53,414
+Alright. Come, let's put on your ear protection.
+
+90
+00:10:56,954 --> 00:10:58,754
+So, can I shoot, instructor?
+
+91
+00:10:59,306 --> 00:11:00,986
+I don't know, can you?
+
+92
+00:11:02,326 --> 00:11:03,560
+I think I can.
+
+93
+00:11:04,291 --> 00:11:05,705
+- Shoot then.
+- Okay.
+
+94
+00:11:05,786 --> 00:11:07,640
+- Shoot.
+- In the name of God.
+
+95
+00:11:11,621 --> 00:11:13,301
+It happens the first time.
+
+96
+00:11:13,479 --> 00:11:15,288
+- We'll fix it on the second try, okay?
+- Okay.
+
+97
+00:11:15,369 --> 00:11:17,611
+- Can I hold it with both hands this time?
+- You can.
+
+98
+00:11:17,692 --> 00:11:21,126
+- It recoils a bit.
+- Okay. Ready, shoot!
+
+99
+00:11:25,169 --> 00:11:27,890
+Great. Well done.
+
+100
+00:11:28,159 --> 00:11:30,374
+You'll do better
+in the next practice.
+
+101
+00:11:31,273 --> 00:11:32,273
+Thank you.
+
+102
+00:11:32,454 --> 00:11:35,192
+Thanks. Come on, brother,
+if you're done, let me out.
+
+103
+00:11:35,273 --> 00:11:36,916
+- Of course, of course.
+- Come on.
+
+104
+00:11:39,048 --> 00:11:43,623
+Instructor, I make furniture.
+Sorry to bother you.
+
+105
+00:11:43,908 --> 00:11:46,797
+The spent bullets that I just shot...
+
+106
+00:11:46,878 --> 00:11:49,598
+...isn't the bullet the part that flies out? Can I take them?
+
+107
+00:11:50,701 --> 00:11:52,157
+What are you doing, brother?
+
+108
+00:11:52,238 --> 00:11:54,576
+- Are you making bullet tables or something?
+- Exactly, instructor.
+
+109
+00:11:54,657 --> 00:11:56,173
+We pour epoxy...
+
+110
+00:11:56,254 --> 00:11:59,553
+...and put things like bullets inside. It turns out really nice.
+
+111
+00:12:01,500 --> 00:12:02,700
+Take them, brother, take them.
+
+112
+00:12:02,781 --> 00:12:04,587
+- Do I go in through here, instructor?
+- You go in through here.
+
+113
+00:12:04,668 --> 00:12:07,353
+- Thank you.
+- I swear, we got stuck with him!
+
+114
+00:12:08,085 --> 00:12:10,942
+Look, instructor, these are the ones I shot.
+
+115
+00:12:11,319 --> 00:12:14,491
+There isn't a single bullet hole.
+Not one hit the target.
+
+116
+00:12:15,949 --> 00:12:17,629
+But I shot very powerfully.
+
+117
+00:12:38,880 --> 00:12:41,117
+Businessman
+Varol Tezkan and his bodyguards...
+
+118
+00:12:41,198 --> 00:12:43,640
+...it is unknown who or which people
+killed them.
+
+119
+00:12:43,742 --> 00:12:46,440
+While the police haven't issued
+any statement on this matter yet...
+
+120
+00:12:46,649 --> 00:12:49,599
+...a young child who was
+there at the time of the incident...
+
+121
+00:12:49,680 --> 00:12:52,064
+...shared those moments in front of our microphones.
+
+122
+00:12:52,265 --> 00:12:54,265
+Were you the one who called the police?
+
+123
+00:12:54,785 --> 00:12:58,113
+No, ma'am, I couldn't call because I don't have a phone.
+
+124
+00:12:58,447 --> 00:13:01,413
+Then other young guys came,
+and I think they called the police.
+
+125
+00:13:01,494 --> 00:13:03,480
+Do you know how the incident happened...
+
+126
+00:13:03,608 --> 00:13:05,148
+...and how much of it did you witness?
+
+127
+00:13:06,708 --> 00:13:10,272
+That man wanted to buy tissues from me, and said:
+"What you have isn't enough...
+
+128
+00:13:10,470 --> 00:13:12,758
+...sell them all to me,
+and go home to sleep."
+
+129
+00:13:13,255 --> 00:13:14,695
+He was a man like an angel.
+
+130
+00:13:14,853 --> 00:13:17,161
+Then I went in that direction
+to get the rest of the tissues.
+
+131
+00:13:17,509 --> 00:13:19,509
+And suddenly I looked, and the man had gone to heaven.
+
+132
+00:13:19,930 --> 00:13:21,450
+Alright, thank you.
+
+133
+00:13:21,531 --> 00:13:25,586
+Famous life coach Uğur Kulaktaş
+continues to meet his fans.
+
+134
+00:13:25,862 --> 00:13:28,776
+Thanks to his popular show
+"Are You Ready for Life?"...
+
+135
+00:13:29,020 --> 00:13:32,045
+...Kulaktaş is a guest
+in the homes of many citizens...
+
+136
+00:13:32,139 --> 00:13:34,721
+...and he's not just a guest,
+but at the same time...
+
+137
+00:13:34,802 --> 00:13:38,231
+...he delights viewers with his conversation
+that feels like therapy.
+
+138
+00:13:38,312 --> 00:13:40,585
+Life is short,
+so always smile.
+
+139
+00:13:40,980 --> 00:13:42,930
+This isn't an ordinary sentence.
+
+140
+00:13:43,426 --> 00:13:47,941
+Happiness is the only thing humans
+have sought from the beginning.
+
+141
+00:13:48,184 --> 00:13:51,444
+And let those around you smile with you too.
+
+142
+00:13:51,788 --> 00:13:54,724
+May their happiness be your happiness.
+
+143
+00:13:54,854 --> 00:13:56,624
+God bless you!
+
+144
+00:13:57,672 --> 00:14:01,082
+(Uğur continues talking on TV)
+
+145
+00:14:01,316 --> 00:14:02,360
+May God grant you success.
+
+146
+00:14:02,761 --> 00:14:04,360
+Thanks, welcome.
+
+147
+00:14:04,591 --> 00:14:06,360
+Hello. I wanted to buy some meat.
+
+148
+00:14:06,441 --> 00:14:07,441
+Certainly.
+
+149
+00:14:07,825 --> 00:14:08,920
+Mom!
+
+150
+00:14:09,441 --> 00:14:10,762
+Coming!
+
+151
+00:14:13,914 --> 00:14:15,746
+- Welcome, my son.
+- Hello.
+
+152
+00:14:16,369 --> 00:14:19,633
+I'd like half a kilogram of diced beef, please.
+
+153
+00:14:19,851 --> 00:14:21,602
+Right away, son, I'll prepare it.
+
+154
+00:14:30,368 --> 00:14:32,023
+How are you anyway, are you doing well?
+
+155
+00:14:32,151 --> 00:14:34,093
+I'm fine, thank you. How are you?
+
+156
+00:14:34,280 --> 00:14:35,280
+Well...
+
+157
+00:14:36,462 --> 00:14:39,701
+Business is a bit slow, but we thank God.
+
+158
+00:14:41,053 --> 00:14:42,647
+How is your work going?
+
+159
+00:14:43,859 --> 00:14:45,384
+We're trying and working.
+
+160
+00:14:49,010 --> 00:14:53,388
+I'm going to ask you something,
+but you have to tell me the truth.
+
+161
+00:14:54,452 --> 00:14:56,960
+We changed the store's address twice...
+
+162
+00:14:57,316 --> 00:14:59,446
+...yet you still shop from us.
+
+163
+00:15:00,159 --> 00:15:02,697
+Son, are you following and watching us?
+
+164
+00:15:05,391 --> 00:15:06,729
+God forbid.
+
+165
+00:15:07,065 --> 00:15:08,930
+Let me just say I like a cheerful face.
+
+166
+00:15:09,408 --> 00:15:11,566
+And you have plenty of that.
+
+167
+00:15:13,392 --> 00:15:15,498
+But if you're bothered,
+I can send...
+
+168
+00:15:15,579 --> 00:15:17,276
+...someone else to shop.
+
+169
+00:15:17,428 --> 00:15:19,268
+So you're not saying you won't come.
+
+170
+00:15:19,428 --> 00:15:21,737
+You're determined to shop from us.
+
+171
+00:15:24,783 --> 00:15:26,463
+Everything I need is right here.
+
+172
+00:15:29,267 --> 00:15:30,267
+Pardon?
+
+173
+00:15:32,001 --> 00:15:34,684
+I mean, everything I want to buy
+is available with you.
+
+174
+00:15:37,083 --> 00:15:38,083
+Good.
+
+175
+00:15:39,628 --> 00:15:41,474
+May God bless your livelihood then.
+
+176
+00:15:45,979 --> 00:15:47,261
+What kind of work do you do?
+
+177
+00:15:48,406 --> 00:15:49,521
+Debt collection.
+
+178
+00:15:51,898 --> 00:15:54,313
+May God help you,
+times are very bad.
+
+179
+00:15:54,394 --> 00:15:56,934
+I mean, one must do any work
+without preferring one over another.
+
+180
+00:16:02,878 --> 00:16:04,091
+Here you go, son.
+
+181
+00:16:07,086 --> 00:16:08,086
+Ready.
+
+182
+00:16:08,206 --> 00:16:09,324
+Thank you.
+
+183
+00:16:10,480 --> 00:16:11,480
+Goodbye.
+
+184
+00:16:15,965 --> 00:16:16,965
+Let's see.
+
+185
+00:16:18,969 --> 00:16:20,173
+Onions...
+
+186
+00:16:20,720 --> 00:16:25,060
+...peppers, tomatoes,
+and there are also diced meat pieces.
+
+187
+00:16:31,986 --> 00:16:33,296
+Çoban kavurma.
+
+188
+00:16:35,133 --> 00:16:36,135
+You're close.
+
+189
+00:16:37,019 --> 00:16:39,277
+- Meat sauté?
+- I don't cook it without mushrooms.
+
+190
+00:16:39,375 --> 00:16:41,796
+Right. You didn't buy mushrooms.
+
+191
+00:16:42,259 --> 00:16:44,049
+It's okay, maybe there are some at home, right?
+
+192
+00:16:44,192 --> 00:16:46,448
+But you haven't bought mushrooms from us
+in two weeks either.
+
+193
+00:16:46,529 --> 00:16:48,790
+Or are you cheating on us
+with another store?
+
+194
+00:16:49,099 --> 00:16:50,453
+I couldn't do that.
+
+195
+00:17:01,156 --> 00:17:02,449
+Here you go.
+
+196
+00:17:12,940 --> 00:17:13,980
+Good evening.
+
+197
+00:17:14,325 --> 00:17:16,111
+You seem to have plenty of money.
+
+198
+00:17:17,145 --> 00:17:18,640
+You didn't take your change.
+
+199
+00:17:29,657 --> 00:17:31,869
+- Good evening.
+- Good evening.
+
+200
+00:19:06,733 --> 00:19:09,216
+This won't do, the service is very slow.
+
+201
+00:19:09,610 --> 00:19:11,883
+Call that chef over so I can see him.
+
+202
+00:19:12,472 --> 00:19:14,705
+Mr. Naci, excuse me, but...
+
+203
+00:19:14,786 --> 00:19:17,582
+...preparing a dish worthy of your taste
+takes some time.
+
+204
+00:19:17,698 --> 00:19:18,698
+Here you go.
+
+205
+00:19:19,540 --> 00:19:21,940
+You look new here.
+
+206
+00:19:37,206 --> 00:19:38,748
+Oh!
+
+207
+00:19:40,396 --> 00:19:43,600
+Look, now you've pleased me.
+
+208
+00:19:44,679 --> 00:19:45,999
+It's delicious.
+
+209
+00:19:46,480 --> 00:19:47,809
+Bon appétit.
+
+210
+00:19:48,100 --> 00:19:49,960
+May God bless this plate.
+
+211
+00:19:50,219 --> 00:19:51,219
+The plate?
+
+212
+00:19:51,440 --> 00:19:52,440
+Yes.
+
+213
+00:19:52,800 --> 00:19:57,370
+Because if not for this plate, who would bring
+your tip here?
+
+214
+00:19:57,999 --> 00:19:59,120
+True.
+
+215
+00:20:06,215 --> 00:20:07,275
+Come here.
+
+216
+00:20:09,580 --> 00:20:10,819
+Take it then.
+
+217
+00:20:12,046 --> 00:20:13,726
+Is there any news?
+
+218
+00:20:14,191 --> 00:20:16,016
+Things are quiet right now.
+
+219
+00:20:18,166 --> 00:20:20,460
+A clash took place nearby recently.
+
+220
+00:20:20,805 --> 00:20:22,214
+Two people were killed.
+
+221
+00:20:23,402 --> 00:20:25,946
+One of the casualties
+was one of Demirci's men.
+
+222
+00:20:27,125 --> 00:20:29,306
+And fearing that it might reach
+the venue's doorstep...
+
+223
+00:20:29,387 --> 00:20:32,304
+...they considered it mutual losses
+and dropped the matter.
+
+224
+00:20:36,145 --> 00:20:37,680
+Is there anything you need from me?
+
+225
+00:20:38,320 --> 00:20:39,320
+Yes.
+
+226
+00:20:45,022 --> 00:20:46,120
+Just take care.
+
+227
+00:23:27,789 --> 00:23:29,165
+"Utku" IT Solutions.
+
+228
+00:23:29,246 --> 00:23:31,432
+Are you available for 749?
+
+229
+00:23:31,645 --> 00:23:33,340
+Please hold.
+
+230
+00:23:42,874 --> 00:23:44,910
+Alright, what's up?
+
+231
+00:23:44,991 --> 00:23:46,891
+At the address
+I'll send in a moment...
+
+232
+00:23:46,972 --> 00:23:50,486
+...across the entire property and garden,
+tomorrow between 13:00 and 13:45...
+
+233
+00:23:50,575 --> 00:23:53,520
+...I want a visual and audio blackout,
+is that possible?
+
+234
+00:23:56,866 --> 00:23:59,328
+I'm fine too, nothing new.
+
+235
+00:24:01,778 --> 00:24:04,305
+I'm checking if the camera control system
+is suitable.
+
+236
+00:24:04,890 --> 00:24:05,954
+Wait.
+
+237
+00:24:12,193 --> 00:24:14,645
+Looks good.
+Is it only 45 minutes?
+
+238
+00:24:14,737 --> 00:24:16,426
+Yes,
+it will start at 13:00...
+
+239
+00:24:16,507 --> 00:24:17,760
+...and won't be less than 45 minutes.
+
+240
+00:24:17,841 --> 00:24:18,974
+Got it...
+
+241
+00:24:20,860 --> 00:24:21,950
+...Tirikyem.
+
+242
+00:24:24,383 --> 00:24:25,487
+Pardon?
+
+243
+00:24:26,709 --> 00:24:27,709
+Nothing.
+
+244
+00:24:28,199 --> 00:24:29,989
+Continue, Rookie 05.
+
+245
+00:24:31,670 --> 00:24:34,440
+Police camera number three
+will be the last to turn off.
+
+246
+00:24:34,521 --> 00:24:36,364
+To the device
+I'm currently calling...
+
+247
+00:24:36,445 --> 00:24:38,320
+...I also want video surveillance.
+
+248
+00:24:38,500 --> 00:24:41,541
+And after completing the request,
+you'll take care of the cameras and recording.
+
+249
+00:24:41,622 --> 00:24:46,171
+By the way, if you're so interested
+in knowing who I am...
+
+250
+00:24:46,540 --> 00:24:48,878
+...I'll also have to be interested
+in knowing who you are...
+
+251
+00:24:48,959 --> 00:24:50,365
+...just so you know.
+
+252
+00:24:50,763 --> 00:24:53,093
+So let's keep
+our distance.
+
+253
+00:26:06,004 --> 00:26:09,562
+We have extra flyers,
+distribute them to everyone one by one, okay?
+
+254
+00:26:14,077 --> 00:26:16,062
+Three, two, one, rehearsal!
+
+255
+00:27:11,411 --> 00:27:12,836
+Why are you knocking on the door?
+
+256
+00:27:12,917 --> 00:27:14,842
+Are we standing here for nothing?
+Who are you?
+
+257
+00:27:14,922 --> 00:27:16,632
+Well, I...
+
+258
+00:27:16,837 --> 00:27:18,517
+I have a backstage pass...
+
+259
+00:27:18,617 --> 00:27:21,689
+...they told me I could see
+Uğur Çolaktaş if I wanted.
+
+260
+00:27:21,770 --> 00:27:23,637
+Mr. Uğur is busy right now.
+
+261
+00:27:24,549 --> 00:27:25,549
+Yes?
+
+262
+00:27:25,630 --> 00:27:28,085
+She has a backstage pass,
+and said she wants to see you.
+
+263
+00:27:30,711 --> 00:27:31,916
+Come in, my dear.
+
+264
+00:27:41,813 --> 00:27:43,569
+Hello, yes bro?
+
+265
+00:27:45,020 --> 00:27:49,469
+I'm a big fan of yours. I'm so excited right now
+that I can't even describe it to you.
+
+266
+00:27:52,110 --> 00:27:55,280
+I was going to say don't get excited,
+but that's how they usually are.
+
+267
+00:27:55,446 --> 00:27:57,286
+I'm so excited right now.
+
+268
+00:28:00,352 --> 00:28:01,952
+Pull yourself together.
+
+269
+00:28:02,862 --> 00:28:07,602
+Is this behavior fitting for a girl
+as beautiful and attractive as you?
+
+270
+00:28:13,054 --> 00:28:16,320
+Did you get embarrassed because I said attractive?
+
+271
+00:28:18,163 --> 00:28:19,318
+Rebellious girl.
+
+272
+00:28:22,831 --> 00:28:25,248
+I'd better go.
+
+273
+00:28:25,390 --> 00:28:27,881
+Wait, you just got here,
+where are you going?
+
+274
+00:28:29,165 --> 00:28:31,618
+Let me give you some water
+to calm your excitement.
+
+275
+00:28:40,206 --> 00:28:43,618
+And if you want, we can go to my place after this.
+
+276
+00:28:44,852 --> 00:28:46,800
+And you can calm your excitement
+at my place a bit.
+
+277
+00:28:55,187 --> 00:28:57,854
+Who do you think you are,
+bursting into my room like this!
+
+278
+00:28:58,320 --> 00:29:00,618
+I'm talking to you!
+Security!
+
+279
+00:29:01,840 --> 00:29:02,840
+Security!
+
+280
+00:29:03,131 --> 00:29:05,543
+I brought that water for you,
+Mr. Uğur.
+
+281
+00:29:06,265 --> 00:29:07,560
+I prepared it myself.
+
+282
+00:29:07,711 --> 00:29:08,824
+Who are you?
+
+283
+00:29:09,800 --> 00:29:12,640
+Are you Uğur Çolaktaş's
+bodyguard?
+
+284
+00:29:12,918 --> 00:29:14,129
+For four years.
+
+285
+00:29:14,408 --> 00:29:16,880
+I asked who you are,
+I haven't seen you before.
+
+286
+00:29:17,036 --> 00:29:20,480
+So you know everything Uğur does,
+don't you?
+
+287
+00:29:20,947 --> 00:29:23,457
+That's right. He goes to the grave, I go to the grave.
+
+288
+00:29:27,200 --> 00:29:28,880
+So, you go to the grave first.
+
+289
+00:29:29,280 --> 00:29:30,280
+Damn it!
+
+290
+00:29:33,344 --> 00:29:35,165
+Help! Is anyone there?
+
+291
+00:29:35,720 --> 00:29:36,720
+Damn it!
+
+292
+00:29:37,840 --> 00:29:40,630
+Is anyone there?
+Help! Is anyone there?
+
+293
+00:29:57,098 --> 00:30:00,533
+Please let me go,
+please let me go!
+
+294
+00:30:05,219 --> 00:30:07,263
+Look, we can make a deal.
+
+295
+00:30:08,300 --> 00:30:09,859
+I have a lot of money.
+
+296
+00:30:16,590 --> 00:30:19,083
+I don't know how much my prayers are answered,
+but...
+
+297
+00:30:20,135 --> 00:30:24,208
+...every minute you spend in Hell,
+the angels of torment will torture you...
+
+298
+00:30:58,038 --> 00:31:00,615
+Order 749 completed.
+
+299
+00:31:27,840 --> 00:31:29,615
+They will rest inside for a while.
+
+300
+00:31:29,892 --> 00:31:31,492
+You'd better go home.
+
+301
+00:31:35,106 --> 00:31:37,006
+And fall in love with someone your own age.
+
+302
+00:31:37,799 --> 00:31:40,200
+And don't act behind your family's back.
+
+303
+00:33:08,382 --> 00:33:13,053
+Caner Ayvazoğlu. 36 years old,
+residing in Kuruçeşme, Istanbul.
+
+304
+00:33:13,715 --> 00:33:18,297
+His known profession, hardware
+and computer software expert.
+
+305
+00:33:19,220 --> 00:33:23,376
+Threat status: digital intruder
+and potential security breach.
+
+306
+00:33:24,983 --> 00:33:29,891
+Likelihood of embezzling funds
+and confidential information.
+
+307
+00:33:32,716 --> 00:33:33,766
+I'm listening to you.
+
+308
+00:33:35,034 --> 00:33:37,582
+He seized some of my private information
+along with its evidence...
+
+309
+00:33:37,663 --> 00:33:39,201
+...and embezzled it.
+
+310
+00:33:39,647 --> 00:33:42,325
+And a decent amount of my money
+disappeared from the system.
+
+311
+00:33:42,765 --> 00:33:43,765
+Evidence?
+
+312
+00:33:44,733 --> 00:33:46,035
+There is none.
+
+313
+00:33:46,633 --> 00:33:50,281
+But let me tell you,
+this man used to work for my company.
+
+314
+00:33:50,426 --> 00:33:53,032
+One day, I scolded him severely
+in front of everyone.
+
+315
+00:33:53,133 --> 00:33:54,573
+I swore at him and everything.
+
+316
+00:33:54,772 --> 00:33:58,075
+So he told me: 'Wait for your day,'
+then stormed off and left.
+
+317
+00:33:58,780 --> 00:34:01,930
+Then I caught him several times watching me
+in front of the company.
+
+318
+00:34:02,276 --> 00:34:04,307
+I'm sure, it was definitely him.
+
+319
+00:34:04,913 --> 00:34:06,767
+And what does any of this have to do with us?
+
+320
+00:34:07,319 --> 00:34:09,783
+- How is it not our business?
+- Simply put, what does it have to do with us?
+
+321
+00:34:11,832 --> 00:34:15,143
+Isn't this my money, brother?
+Did I come here for nothing?
+
+322
+00:34:17,372 --> 00:34:18,514
+Our justice system...
+
+323
+00:34:18,595 --> 00:34:21,592
+...does not operate on a "pay for service" basis,
+sir.
+
+324
+00:34:21,740 --> 00:34:24,298
+If we only cared
+about financial satisfaction...
+
+325
+00:34:24,379 --> 00:34:26,979
+...not a single person would be alive
+in this country, including you.
+
+326
+00:34:27,701 --> 00:34:30,140
+I don't need someone with the potential to commit a crime...
+
+327
+00:34:30,580 --> 00:34:32,945
+...I need someone who has actually committed a crime.
+
+328
+00:34:33,046 --> 00:34:38,023
+To tip the scales,
+you have to give me something heavier.
+
+329
+00:35:08,273 --> 00:35:10,645
+Request 754 accepted.
+
+330
+00:36:03,934 --> 00:36:05,800
+Give the request to Rookie 03.
+
+331
+00:36:18,712 --> 00:36:21,612
+You will be getting off the bus in two minutes, sir.
+
+332
+00:37:55,520 --> 00:37:57,200
+I hate this place.
+
+333
+00:37:57,521 --> 00:37:59,157
+Nobody is holding you back, brother.
+
+334
+00:38:05,487 --> 00:38:09,800
+Man, sometimes I say I should leave,
+what am I doing here?
+
+335
+00:38:09,891 --> 00:38:14,120
+Then I tell myself I won't make this kind of money
+in any other job for the rest of my life.
+
+336
+00:38:14,560 --> 00:38:15,560
+Unfortunately.
+
+337
+00:38:17,240 --> 00:38:20,133
+We work on the brink of death.
+Damn this...
+
+338
+00:38:51,786 --> 00:38:53,338
+Money isn't made easily.
+
+339
+00:38:54,177 --> 00:38:56,669
+You fall for the provocations of external forces
+way too quickly, brother.
+
+340
+00:38:56,750 --> 00:38:59,209
+You have to see the big picture,
+the big picture.
+
+341
+00:38:59,315 --> 00:39:02,149
+Great joke, I laughed a lot.
+Come on, head upstairs, I'll cover you.
+
+342
+00:39:02,367 --> 00:39:03,809
+-When you're ready.
+-Okay.
+
+343
+00:39:08,485 --> 00:39:09,485
+Ready.
+
+344
+00:40:33,800 --> 00:40:36,080
+Half of these people
+are considered young.
+
+345
+00:40:38,407 --> 00:40:40,120
+In the end, it's not our fault.
+
+346
+00:40:40,426 --> 00:40:41,952
+What we do is legal.
+
+347
+00:40:43,559 --> 00:40:46,494
+You are so right, your words are completely true,
+but they died before hearing that.
+
+348
+00:40:48,791 --> 00:40:51,000
+Explain this sensitivity of yours
+to the bullet they fired.
+
+349
+00:41:29,940 --> 00:41:31,620
+I hate this place.
+
+350
+00:43:04,201 --> 00:43:05,321
+Get up, man, get up!
+
+351
+00:43:06,103 --> 00:43:08,607
+We're going to feed the crows their shit, come on.
+
+352
+00:43:08,698 --> 00:43:11,647
+What lovely jokes you make
+this early in the morning.
+
+353
+00:43:11,728 --> 00:43:13,008
+Why don't you get up on stage?
+
+354
+00:43:13,353 --> 00:43:15,539
+At three in the morning,
+this is the best I can do, what can we do.
+
+355
+00:43:21,946 --> 00:43:24,748
+Alright, we're up,
+why are you still hovering over me?
+
+356
+00:43:33,800 --> 00:43:37,166
+Brother, for a few weeks now,
+your head hasn't been in the game.
+
+357
+00:43:37,270 --> 00:43:38,710
+Is everything okay, brother?
+
+358
+00:43:39,543 --> 00:43:40,720
+What does that mean?
+
+359
+00:43:42,627 --> 00:43:46,006
+You've gotten too preoccupied
+with this child rebels case.
+
+360
+00:43:47,413 --> 00:43:49,685
+Tomorrow or the day after,
+your eyes might lock with one of theirs...
+
+361
+00:43:49,765 --> 00:43:52,840
+...and your arms and legs will freeze up.
+We don't want to get ourselves into trouble.
+
+362
+00:43:56,739 --> 00:43:59,854
+Brother, you go outside
+and drink a nice coffee...
+
+363
+00:43:59,935 --> 00:44:01,570
+...and I'll get dressed and come, deal?
+
+364
+00:44:21,494 --> 00:44:22,843
+Crow shit.
+
+365
+00:44:23,914 --> 00:44:24,914
+The shipment...
+
+366
+00:44:27,455 --> 00:44:29,320
+Crow. Crow shit.
+
+367
+00:44:29,855 --> 00:44:30,945
+Crow shit.
+
+368
+00:44:31,026 --> 00:44:32,098
+'Yes man'!
+
+369
+00:45:07,051 --> 00:45:08,398
+But he learns faster than you.
+
+370
+00:45:08,479 --> 00:45:09,920
+What are you talking about this early in the morning?
+
+371
+00:45:10,008 --> 00:45:11,615
+Hey, crow shit!
+
+372
+00:45:14,913 --> 00:45:16,327
+-Crow shit.
+-Yes.
+
+373
+00:46:41,958 --> 00:46:42,985
+Brother...
+
+374
+00:46:44,431 --> 00:46:46,545
+...may God bless you, but...
+
+375
+00:46:48,041 --> 00:46:49,522
+Was it good again?
+
+376
+00:46:53,245 --> 00:46:55,226
+Son, it's not about the food...
+
+377
+00:46:55,967 --> 00:46:59,742
+...you have to know how to look around and discover.
+
+378
+00:47:01,260 --> 00:47:04,322
+The man came, pulled out his money,
+and counted it...
+
+379
+00:47:04,403 --> 00:47:07,376
+...and just as he was about to give it, he saw you and got confused.
+
+380
+00:47:07,727 --> 00:47:10,071
+Is this man homeless, or a beggar...
+
+381
+00:47:10,360 --> 00:47:13,561
+...or is he on this sidewalk to exercise? He didn't know, I mean.
+
+382
+00:47:14,004 --> 00:47:17,930
+Thank God, we don't need money, but
+why send away disappointed someone who comes to us, right?
+
+383
+00:47:30,400 --> 00:47:32,400
+You mean I shouldn't be a distraction,
+right?
+
+384
+00:47:35,213 --> 00:47:39,850
+Short visits are best.
+Come on, stay safe.
+
+385
+00:47:43,355 --> 00:47:46,800
+Listen to me,
+don't worry about those gunshots.
+
+386
+00:47:46,987 --> 00:47:48,401
+It will become clear tomorrow.
+
+387
+00:50:12,950 --> 00:50:14,626
+I couldn't keep my promise.
+
+388
+00:50:15,866 --> 00:50:16,866
+I couldn't keep it.
+
