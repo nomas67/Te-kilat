@@ -236,6 +236,31 @@
             "duration": ""
           }
         ]
+      },
+      {
+        "season": 2,
+        "episodes": [
+          {
+            "episode": 2,
+            "video_url": "https://s10.grandharbortechnologyworks.space/fpir5a6cxuvgyq/l57aujdq/play/1kkhm/master.txt",
+            "subtitle_url": "",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "",
+            "intro_end": "",
+            "duration": ""
+          },
+          {
+            "episode": 3,
+            "video_url": "https://s9.westbridgebrandstudio.shop/fpir5a6cxuvgyq/4knx5kps/play/0z2wh/master.txt",
+            "subtitle_url": "",
+            "image_url": "",
+            "audio_url": "",
+            "intro_start": "",
+            "intro_end": "",
+            "duration": ""
+          }
+        ]
       }
     ]
   },
