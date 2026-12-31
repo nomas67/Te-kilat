@@ -224,9 +224,14 @@
             "intro_start": "",
             "intro_end": "",
             "duration": ""
-          },
+          }
+        ]
+      },
+      {
+        "season": 2,
+        "episodes": [
           {
-            "episode": 3,
+            "episode": 1,
             "video_url": "https://s10.crystalwaveenterprise.store/fpir5a6cxuvgyq/6u64or5h/play/kobn4/master.txt",
             "subtitle_url": "",
             "image_url": "",
@@ -234,12 +239,7 @@
             "intro_start": "",
             "intro_end": "",
             "duration": ""
-          }
-        ]
-      },
-      {
-        "season": 2,
-        "episodes": [
+          },
           {
             "episode": 2,
             "video_url": "https://s10.grandharbortechnologyworks.space/fpir5a6cxuvgyq/l57aujdq/play/1kkhm/master.txt",
