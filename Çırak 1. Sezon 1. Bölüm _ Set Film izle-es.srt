@@ -1,0 +1,1598 @@
+﻿1
+00:00:10,720 --> 00:00:12,238
+Solicitud 741.
+
+2
+00:00:12,452 --> 00:00:13,492
+Farul Tezkan.
+
+3
+00:00:13,627 --> 00:00:14,846
+65 años de edad.
+
+4
+00:00:15,195 --> 00:00:17,128
+Ocupación conocida: contratista.
+
+5
+00:00:17,306 --> 00:00:21,210
+Motivo de la solicitud: fraude, robo de los derechos de las personas...
+
+6
+00:00:21,291 --> 00:00:23,486
+...maltrato constante a sus empleados...
+
+7
+00:00:23,579 --> 00:00:25,654
+...extorsión y falsificación de documentos.
+
+8
+00:00:26,032 --> 00:00:28,247
+Su rutina: cada tres meses en su oficina privada...
+
+9
+00:00:28,328 --> 00:00:32,224
+...D. A., quien trabaja en el Centro de Belleza Karakash, le tiñe el cabello...
+
+10
+00:00:32,411 --> 00:00:33,722
+...seguido de un masaje.
+
+11
+00:00:33,806 --> 00:00:37,775
+Todos los jueves a las 10:30 en un conocido restaurante de Beykoz...
+
+12
+00:00:37,856 --> 00:00:41,428
+...se sienta con tres de sus conocidos amigos empresarios...
+
+13
+00:00:41,509 --> 00:00:43,442
+...a comer y decir tonterías durante hora y media.
+
+14
+00:00:43,919 --> 00:00:45,459
+Debido a que su esposa se lo prohíbe en casa...
+
+15
+00:00:45,540 --> 00:00:49,615
+...los lunes, miércoles y viernes entre las 10:00 y las 11:00...
+
+16
+00:00:49,696 --> 00:00:52,360
+...en el túnel de Karaköy de camino a casa...
+
+17
+00:00:52,440 --> 00:00:55,241
+...detiene su coche blindado con sus dos guardaespaldas...
+
+18
+00:00:55,322 --> 00:00:57,602
+...y come shirdan a solas dentro del coche.
+
+19
+00:00:58,676 --> 00:01:00,426
+Se ha contactado a la empresa de software Utku...
+
+20
+00:01:00,507 --> 00:01:03,379
+...se ha planeado la esterilización visual y auditiva...
+
+21
+00:01:03,460 --> 00:01:05,143
+...la información ha sido transferida a la empresa.
+
+22
+00:01:05,948 --> 00:01:10,245
+Fecha prevista de finalización de la solicitud: 6 de marzo de 2024.
+
+23
+00:01:29,611 --> 00:01:33,419
+♪ Dicen que el hombre nace inocente ♪
+
+24
+00:01:35,957 --> 00:01:39,640
+♪ Se vuelve niño, sueña sueños ♪
+
+25
+00:01:40,825 --> 00:01:44,040
+♪ Cuando crece y madura ♪
+
+26
+00:01:45,422 --> 00:01:49,125
+♪ Un día se vuelve culpable ♪
+
+27
+00:01:50,110 --> 00:01:53,743
+♪ No codicies más ♪
+
+28
+00:01:55,140 --> 00:01:58,407
+♪ No pongas la mano en los derechos de los demás ♪
+
+29
+00:01:59,953 --> 00:02:03,152
+♪ Si no conoces tu límite ♪
+
+30
+00:02:04,752 --> 00:02:08,764
+♪ La justicia será tu destino ♪
+
+31
+00:02:09,141 --> 00:02:11,448
+♪ Ojo por ojo, diente por diente ♪
+
+32
+00:02:11,600 --> 00:02:14,036
+♪ Sangre por sangre, alma por alma ♪
+
+33
+00:02:14,346 --> 00:02:16,406
+♪ Seguramente se irá mañana ♪
+
+34
+00:02:16,780 --> 00:02:19,117
+♪ Quien no aprende de la terquedad ♪
+
+35
+00:02:19,290 --> 00:02:21,461
+♪ Seguramente se irá mañana ♪
+
+36
+00:02:21,542 --> 00:02:23,592
+♪ Quien no se abstiene de la terquedad ♪
+
+37
+00:02:23,673 --> 00:02:25,947
+♪ Ojo por ojo, diente por diente ♪
+
+38
+00:02:26,028 --> 00:02:28,697
+♪ Sangre por sangre, alma por alma ♪
+
+39
+00:02:28,778 --> 00:02:30,969
+♪ Seguramente se irá mañana ♪
+
+40
+00:02:31,050 --> 00:02:33,446
+♪ Quien no aprende de la terquedad ♪
+
+41
+00:02:33,527 --> 00:02:35,773
+♪ Seguramente se irá mañana ♪
+
+42
+00:02:35,854 --> 00:02:37,946
+♪ Quien no se abstiene de la terquedad ♪
+
+43
+00:02:38,259 --> 00:02:40,305
+♪ Quien no se abstiene de la terquedad ♪
+
+44
+00:02:40,649 --> 00:02:43,797
+♪ Quien no se abstiene de la terquedad ♪
+
+45
+00:02:45,297 --> 00:02:49,711
+♪ Equilibra la balanza y dicta tu sentencia ♪
+
+46
+00:02:50,834 --> 00:02:53,365
+♪ Haz lo que sea necesario, hijo mío ♪
+
+47
+00:02:53,564 --> 00:02:55,838
+♪ Ojo por ojo, diente por diente ♪
+
+48
+00:02:55,919 --> 00:02:58,588
+♪ Sangre por sangre, alma por alma ♪
+
+49
+00:02:58,728 --> 00:03:00,919
+♪ Seguramente se irá mañana ♪
+
+50
+00:03:01,000 --> 00:03:03,396
+♪ Quien no aprende de la terquedad ♪
+
+51
+00:03:03,516 --> 00:03:05,762
+♪ Seguramente se irá mañana ♪
+
+52
+00:03:05,883 --> 00:03:07,904
+♪ Quien no se abstiene de la terquedad ♪
+
+53
+00:03:08,056 --> 00:03:12,563
+♪ Quien no se abstiene de la terquedad ♪
+
+54
+00:03:30,852 --> 00:03:32,609
+Hermano, ¿puedes echar un vistazo?
+
+55
+00:03:32,700 --> 00:03:35,730
+Hermano, me quedan tres paquetes de pañuelos, cómpramelos para que pueda irme a casa.
+
+56
+00:03:36,058 --> 00:03:37,320
+¡Quítate de mi vista!
+
+57
+00:03:44,897 --> 00:03:45,897
+¡Quita esto!
+
+58
+00:03:46,286 --> 00:03:47,754
+Sí, señor.
+
+59
+00:03:50,635 --> 00:03:51,891
+¡Largo de aquí, niño!
+
+60
+00:03:52,050 --> 00:03:54,236
+¡Muévelo tú mismo, camello!
+
+61
+00:03:54,735 --> 00:03:56,124
+¡Estamos en problemas!
+
+62
+00:04:00,856 --> 00:04:03,022
+¡Maldito seas! ¡Ven aquí!
+
+63
+00:04:11,850 --> 00:04:14,437
+Ve a mirar a ese idiota. Nos vamos en un momento.
+
+64
+00:04:14,518 --> 00:04:15,638
+Inmediatamente, señor.
+
+65
+00:04:24,970 --> 00:04:27,633
+- No está aquí.
+- ¡Oye tú, busca con cuidado! Encuéntralo.
+
+66
+00:04:27,714 --> 00:04:28,845
+Sí, señor.
+
+67
+00:05:31,378 --> 00:05:33,133
+¡Hola, hola!
+
+68
+00:05:33,472 --> 00:05:36,320
+¡Emergencia! Vengan a la ubicación del vehículo inmediatamente.
+
+69
+00:05:59,280 --> 00:06:02,166
+¡Hola! ¿Dónde están esos sinvergüenzas, dónde están?
+
+70
+00:06:02,652 --> 00:06:05,320
+¡Rápido! El cristal no aguantará mucho más.
+
+71
+00:08:04,575 --> 00:08:07,041
+Insistes en seguir vivo, ¿no es así?
+
+72
+00:08:08,861 --> 00:08:10,377
+Pero la balanza no dice lo mismo.
+
+73
+00:09:52,451 --> 00:09:54,460
+Solicitud 741 completada.
+
+74
+00:10:15,957 --> 00:10:16,957
+¡Hop!
+
+75
+00:10:17,292 --> 00:10:18,657
+Mira, este es el gatillo.
+
+76
+00:10:19,629 --> 00:10:22,967
+Una vez que lo toques, la bala en el cañón dará directamente en el objetivo.
+
+77
+00:10:23,048 --> 00:10:24,048
+¿Tenemos un trato?
+
+78
+00:10:24,129 --> 00:10:27,078
+Maestro, esto es algo maravilloso. Lo juro por Dios, es maravilloso.
+
+79
+00:10:27,159 --> 00:10:30,880
+Sin ánimo de ofender, pero a mí también me interesan las armas.
+
+80
+00:10:31,291 --> 00:10:32,320
+¿Has disparado un arma alguna vez?
+
+81
+00:10:32,983 --> 00:10:37,360
+Señor, mis tíos tienen casas en las tierras altas del Mar Negro.
+
+82
+00:10:37,458 --> 00:10:39,394
+Disparé desde el balcón dos o tres veces allí.
+
+83
+00:10:39,772 --> 00:10:42,651
+Muy bien, ¿vamos a disparar hoy o vas a visitar a tus tíos?
+
+84
+00:10:42,925 --> 00:10:43,925
+¿Perdón?
+
+85
+00:10:44,146 --> 00:10:47,346
+Digo, amigo, que tengo muchos clientes afuera.
+
+86
+00:10:47,493 --> 00:10:48,803
+¿Vamos a disparar hoy?
+
+87
+00:10:49,068 --> 00:10:50,068
+Por supuesto, por supuesto.
+
+88
+00:10:50,520 --> 00:10:51,558
+- ¿Estás listo?
+- Sí.
+
+89
+00:10:51,639 --> 00:10:53,414
+Bien. Vamos, pongámonos tu protección auditiva.
+
+90
+00:10:56,954 --> 00:10:58,754
+Entonces, ¿puedo disparar, instructor?
+
+91
+00:10:59,306 --> 00:11:00,986
+No lo sé, ¿puedes?
+
+92
+00:11:02,326 --> 00:11:03,560
+Creo que puedo.
+
+93
+00:11:04,291 --> 00:11:05,705
+- Dispara entonces.
+- De acuerdo.
+
+94
+00:11:05,786 --> 00:11:07,640
+- Dispara.
+- En el nombre de Dios.
+
+95
+00:11:11,621 --> 00:11:13,301
+Pasa la primera vez.
+
+96
+00:11:13,479 --> 00:11:15,288
+- Lo arreglaremos en el segundo intento, ¿de acuerdo?
+- De acuerdo.
+
+97
+00:11:15,369 --> 00:11:17,611
+- ¿Puedo sostenerla con ambas manos esta vez?
+- Puedes.
+
+98
+00:11:17,692 --> 00:11:21,126
+- Retrocede un poco.
+- Bien. ¡Listo, dispara!
+
+99
+00:11:25,169 --> 00:11:27,890
+Genial. Bien hecho.
+
+100
+00:11:28,159 --> 00:11:30,374
+Lo harás mejor en la próxima práctica.
+
+101
+00:11:31,273 --> 00:11:32,273
+Gracias.
+
+102
+00:11:32,454 --> 00:11:35,192
+Gracias. Vamos, hermano, si ya terminaste, déjame salir.
+
+103
+00:11:35,273 --> 00:11:36,916
+- Por supuesto, por supuesto.
+- Vamos.
+
+104
+00:11:39,048 --> 00:11:43,623
+Instructor, hago muebles. Disculpe que le moleste.
+
+105
+00:11:43,908 --> 00:11:46,797
+Las balas disparadas que acabo de usar...
+
+106
+00:11:46,878 --> 00:11:49,598
+...¿no es la bala la parte que sale volando? ¿Puedo quedármelas?
+
+107
+00:11:50,701 --> 00:11:52,157
+¿Qué haces, hermano?
+
+108
+00:11:52,238 --> 00:11:54,576
+- ¿Estás haciendo mesas de balas o algo así?
+- Exactamente, instructor.
+
+109
+00:11:54,657 --> 00:11:56,173
+Vertemos epoxi...
+
+110
+00:11:56,254 --> 00:11:59,553
+...y ponemos cosas como balas dentro. Queda realmente bien.
+
+111
+00:12:01,500 --> 00:12:02,700
+Tómalas, hermano, tómalas.
+
+112
+00:12:02,781 --> 00:12:04,587
+- ¿Entro por aquí, instructor?
+- Entras por aquí.
+
+113
+00:12:04,668 --> 00:12:07,353
+- Gracias.
+- ¡Lo juro, nos hemos quedado atrapados con él!
+
+114
+00:12:08,085 --> 00:12:10,942
+Mira, instructor, estas son las que disparé.
+
+115
+00:12:11,319 --> 00:12:14,491
+No hay ni un solo agujero de bala. Ninguna dio en el blanco.
+
+116
+00:12:15,949 --> 00:12:17,629
+Pero disparé con mucha fuerza.
+
+117
+00:12:38,880 --> 00:12:41,117
+El empresario Varol Tezkan y sus guardaespaldas...
+
+118
+00:12:41,198 --> 00:12:43,640
+...no se sabe quién o qué personas los mataron.
+
+119
+00:12:43,742 --> 00:12:46,440
+Aunque la policía aún no ha emitido ninguna declaración sobre este asunto...
+
+120
+00:12:46,649 --> 00:12:49,599
+...un niño pequeño que estaba allí en el momento del incidente...
+
+121
+00:12:49,680 --> 00:12:52,064
+...compartió esos momentos frente a nuestros micrófonos.
+
+122
+00:12:52,265 --> 00:12:54,265
+¿Fuiste tú quien llamó a la policía?
+
+123
+00:12:54,785 --> 00:12:58,113
+No, señora, no pude llamar porque no tengo teléfono.
+
+124
+00:12:58,447 --> 00:13:01,413
+Luego llegaron otros chicos jóvenes y creo que ellos llamaron a la policía.
+
+125
+00:13:01,494 --> 00:13:03,480
+¿Sabes cómo ocurrió el incidente...
+
+126
+00:13:03,608 --> 00:13:05,148
+...y cuánto viste de él?
+
+127
+00:13:06,708 --> 00:13:10,272
+Ese hombre quería comprarme pañuelos y dijo: "Lo que tienes no es suficiente...
+
+128
+00:13:10,470 --> 00:13:12,758
+...véndemelos todos y vete a casa a dormir".
+
+129
+00:13:13,255 --> 00:13:14,695
+Era un hombre como un ángel.
+
+130
+00:13:14,853 --> 00:13:17,161
+Entonces fui en esa dirección para buscar el resto de los pañuelos.
+
+131
+00:13:17,509 --> 00:13:19,509
+Y de repente miré, y el hombre se había ido al cielo.
+
+132
+00:13:19,930 --> 00:13:21,450
+Muy bien, gracias.
+
+133
+00:13:21,531 --> 00:13:25,586
+El famoso coach de vida Uğur Kulaktaş sigue reuniéndose con sus fans.
+
+134
+00:13:25,862 --> 00:13:28,776
+Gracias a su popular programa "¿Estás listo para la vida?"...
+
+135
+00:13:29,020 --> 00:13:32,045
+...Kulaktaş es un invitado en los hogares de muchos ciudadanos...
+
+136
+00:13:32,139 --> 00:13:34,721
+...y no es solo un invitado, sino que al mismo tiempo...
+
+137
+00:13:34,802 --> 00:13:38,231
+...deleita a los espectadores con su conversación que parece terapia.
+
+138
+00:13:38,312 --> 00:13:40,585
+La vida es corta, así que siempre sonríe.
+
+139
+00:13:40,980 --> 00:13:42,930
+Esta no es una frase común.
+
+140
+00:13:43,426 --> 00:13:47,941
+La felicidad es lo único que los humanos han buscado desde el principio.
+
+141
+00:13:48,184 --> 00:13:51,444
+Y deja que los que te rodean sonrían contigo también.
+
+142
+00:13:51,788 --> 00:13:54,724
+Que su felicidad sea tu felicidad.
+
+143
+00:13:54,854 --> 00:13:56,624
+¡Que Dios te bendiga!
+
+144
+00:13:57,672 --> 00:14:01,082
+(Uğur sigue hablando en la televisión)
+
+145
+00:14:01,316 --> 00:14:02,360
+Que Dios te conceda éxito.
+
+146
+00:14:02,761 --> 00:14:04,360
+Gracias, bienvenido.
+
+147
+00:14:04,591 --> 00:14:06,360
+Hola. Quería comprar algo de carne.
+
+148
+00:14:06,441 --> 00:14:07,441
+Por supuesto.
+
+149
+00:14:07,825 --> 00:14:08,920
+¡Mamá!
+
+150
+00:14:09,441 --> 00:14:10,762
+¡Voy!
+
+151
+00:14:13,914 --> 00:14:15,746
+- Bienvenido, hijo.
+- Hola.
+
+152
+00:14:16,369 --> 00:14:19,633
+Me gustaría medio kilo de carne de res picada, por favor.
+
+153
+00:14:19,851 --> 00:14:21,602
+Enseguida, hijo, te lo preparo.
+
+154
+00:14:30,368 --> 00:14:32,023
+¿Cómo estás, por cierto? ¿Te va bien?
+
+155
+00:14:32,151 --> 00:14:34,093
+Estoy bien, gracias. ¿Cómo estás tú?
+
+156
+00:14:34,280 --> 00:14:35,280
+Bien...
+
+157
+00:14:36,462 --> 00:14:39,701
+El negocio va un poco lento, pero le damos gracias a Dios.
+
+158
+00:14:41,053 --> 00:14:42,647
+¿Cómo va tu trabajo?
+
+159
+00:14:43,859 --> 00:14:45,384
+Estamos intentándolo y trabajando.
+
+160
+00:14:49,010 --> 00:14:53,388
+Te voy a preguntar algo, pero tienes que decirme la verdad.
+
+161
+00:14:54,452 --> 00:14:56,960
+Hemos cambiado la dirección de la tienda dos veces...
+
+162
+00:14:57,316 --> 00:14:59,446
+...y aun así sigues comprándonos.
+
+163
+00:15:00,159 --> 00:15:02,697
+Hijo, ¿nos estás siguiendo y observando?
+
+164
+00:15:05,391 --> 00:15:06,729
+Dios no lo quiera.
+
+165
+00:15:07,065 --> 00:15:08,930
+Solo diré que me gusta una cara alegre.
+
+166
+00:15:09,408 --> 00:15:11,566
+Y tú tienes mucha de eso.
+
+167
+00:15:13,392 --> 00:15:15,498
+Pero si te molesta, puedo enviar...
+
+168
+00:15:15,579 --> 00:15:17,276
+...a alguien más a comprar.
+
+169
+00:15:17,428 --> 00:15:19,268
+Así que no estás diciendo que no vendrás.
+
+170
+00:15:19,428 --> 00:15:21,737
+Estás decidido a comprarnos a nosotros.
+
+171
+00:15:24,783 --> 00:15:26,463
+Todo lo que necesito está justo aquí.
+
+172
+00:15:29,267 --> 00:15:30,267
+¿Perdón?
+
+173
+00:15:32,001 --> 00:15:34,684
+Quiero decir, todo lo que quiero comprar está disponible con ustedes.
+
+174
+00:15:37,083 --> 00:15:38,083
+Bien.
+
+175
+00:15:39,628 --> 00:15:41,474
+Que Dios bendiga tu sustento entonces.
+
+176
+00:15:45,979 --> 00:15:47,261
+¿Qué tipo de trabajo haces?
+
+177
+00:15:48,406 --> 00:15:49,521
+Cobranza de deudas.
+
+178
+00:15:51,898 --> 00:15:54,313
+Que Dios te ayude, los tiempos están muy mal.
+
+179
+00:15:54,394 --> 00:15:56,934
+Es decir, uno debe hacer cualquier trabajo sin preferir uno sobre otro.
+
+180
+00:16:02,878 --> 00:16:04,091
+Aquí tienes, hijo.
+
+181
+00:16:07,086 --> 00:16:08,086
+Listo.
+
+182
+00:16:08,206 --> 00:16:09,324
+Gracias.
+
+183
+00:16:10,480 --> 00:16:11,480
+Adiós.
+
+184
+00:16:15,965 --> 00:16:16,965
+Veamos.
+
+185
+00:16:18,969 --> 00:16:20,173
+Cebollas...
+
+186
+00:16:20,720 --> 00:16:25,060
+...pimientos, tomates, y también hay trozos de carne cortada.
+
+187
+00:16:31,986 --> 00:16:33,296
+Çoban kavurma.
+
+188
+00:16:35,133 --> 00:16:36,135
+Estás cerca.
+
+189
+00:16:37,019 --> 00:16:39,277
+- ¿Salteado de carne? - No lo cocino sin champiñones.
+
+190
+00:16:39,375 --> 00:16:41,796
+Cierto. No compraste champiñones.
+
+191
+00:16:42,259 --> 00:16:44,049
+Está bien, tal vez haya algunos en casa, ¿verdad?
+
+192
+00:16:44,192 --> 00:16:46,448
+Pero tampoco has comprado champiñones con nosotros en dos semanas.
+
+193
+00:16:46,529 --> 00:16:48,790
+¿O nos estás engañando con otra tienda?
+
+194
+00:16:49,099 --> 00:16:50,453
+No podría hacer eso.
+
+195
+00:17:01,156 --> 00:17:02,449
+Aquí tienes.
+
+196
+00:17:12,940 --> 00:17:13,980
+Buenas noches.
+
+197
+00:17:14,325 --> 00:17:16,111
+Parece que tienes mucho dinero.
+
+198
+00:17:17,145 --> 00:17:18,640
+No tomaste tu cambio.
+
+199
+00:17:29,657 --> 00:17:31,869
+- Buenas noches. - Buenas noches.
+
+200
+00:19:06,733 --> 00:19:09,216
+Esto no sirve, el servicio es muy lento.
+
+201
+00:19:09,610 --> 00:19:11,883
+Llama al chef para que pueda verlo.
+
+202
+00:19:12,472 --> 00:19:14,705
+Sr. Naci, disculpe, pero...
+
+203
+00:19:14,786 --> 00:19:17,582
+...preparar un plato digno de su gusto lleva algo de tiempo.
+
+204
+00:19:17,698 --> 00:19:18,698
+Aquí tiene.
+
+205
+00:19:19,540 --> 00:19:21,940
+Pareces nuevo aquí.
+
+206
+00:19:37,206 --> 00:19:38,748
+¡Oh!
+
+207
+00:19:40,396 --> 00:19:43,600
+Mira, ahora sí me has complacido.
+
+208
+00:19:44,679 --> 00:19:45,999
+Está delicioso.
+
+209
+00:19:46,480 --> 00:19:47,809
+Buen provecho.
+
+210
+00:19:48,100 --> 00:19:49,960
+Que Dios bendiga este plato.
+
+211
+00:19:50,219 --> 00:19:51,219
+¿El plato?
+
+212
+00:19:51,440 --> 00:19:52,440
+Sí.
+
+213
+00:19:52,800 --> 00:19:57,370
+Porque si no fuera por este plato, ¿quién traería tu propina aquí?
+
+214
+00:19:57,999 --> 00:19:59,120
+Cierto.
+
+215
+00:20:06,215 --> 00:20:07,275
+Ven aquí.
+
+216
+00:20:09,580 --> 00:20:10,819
+Tómalo entonces.
+
+217
+00:20:12,046 --> 00:20:13,726
+¿Hay alguna novedad?
+
+218
+00:20:14,191 --> 00:20:16,016
+Las cosas están tranquilas ahora mismo.
+
+219
+00:20:18,166 --> 00:20:20,460
+Hubo un enfrentamiento cerca hace poco.
+
+220
+00:20:20,805 --> 00:20:22,214
+Dos personas murieron.
+
+221
+00:20:23,402 --> 00:20:25,946
+Una de las bajas era uno de los hombres de Demirci.
+
+222
+00:20:27,125 --> 00:20:29,306
+Y temiendo que pudiera llegar a la puerta del lugar...
+
+223
+00:20:29,387 --> 00:20:32,304
+...consideraron que fueron pérdidas mutuas y dejaron el asunto.
+
+224
+00:20:36,145 --> 00:20:37,680
+¿Hay algo que necesites de mí?
+
+225
+00:20:38,320 --> 00:20:39,320
+Sí.
+
+226
+00:20:45,022 --> 00:20:46,120
+Solo cuídate.
+
+227
+00:23:27,789 --> 00:23:29,165
+Soluciones informáticas "Utku".
+
+228
+00:23:29,246 --> 00:23:31,432
+¿Estás disponible para el 749?
+
+229
+00:23:31,645 --> 00:23:33,340
+Por favor, espere.
+
+230
+00:23:42,874 --> 00:23:44,910
+Muy bien, ¿qué pasa?
+
+231
+00:23:44,991 --> 00:23:46,891
+En la dirección que enviaré en un momento...
+
+232
+00:23:46,972 --> 00:23:50,486
+...en toda la propiedad y el jardín, mañana entre las 13:00 y las 13:45...
+
+233
+00:23:50,575 --> 00:23:53,520
+...quiero un apagón visual y de audio, ¿es posible?
+
+234
+00:23:56,866 --> 00:23:59,328
+Yo también estoy bien, nada nuevo.
+
+235
+00:24:01,778 --> 00:24:04,305
+Estoy comprobando si el sistema de control de la cámara es adecuado.
+
+236
+00:24:04,890 --> 00:24:05,954
+Espera.
+
+237
+00:24:12,193 --> 00:24:14,645
+Se ve bien. ¿Es solo de 45 minutos?
+
+238
+00:24:14,737 --> 00:24:16,426
+Sí, comenzará a las 13:00...
+
+239
+00:24:16,507 --> 00:24:17,760
+...y no durará menos de 45 minutos.
+
+240
+00:24:17,841 --> 00:24:18,974
+Entendido...
+
+241
+00:24:20,860 --> 00:24:21,950
+...Tirikyem.
+
+242
+00:24:24,383 --> 00:24:25,487
+¿Perdón?
+
+243
+00:24:26,709 --> 00:24:27,709
+Nada.
+
+244
+00:24:28,199 --> 00:24:29,989
+Continúa, Novato 05.
+
+245
+00:24:31,670 --> 00:24:34,440
+La cámara policial número tres será la última en apagarse.
+
+246
+00:24:34,521 --> 00:24:36,364
+Para el dispositivo al que estoy llamando actualmente...
+
+247
+00:24:36,445 --> 00:24:38,320
+...también quiero videovigilancia.
+
+248
+00:24:38,500 --> 00:24:41,541
+Y después de completar la solicitud, te encargarás de las cámaras y la grabación.
+
+249
+00:24:41,622 --> 00:24:46,171
+Por cierto, si tienes tanto interés en saber quién soy...
+
+250
+00:24:46,540 --> 00:24:48,878
+...también tendré que tener interés en saber quién eres...
+
+251
+00:24:48,959 --> 00:24:50,365
+...para que lo sepas.
+
+252
+00:24:50,763 --> 00:24:53,093
+Así que mantengamos nuestra distancia.
+
+253
+00:26:06,004 --> 00:26:09,562
+Tenemos folletos adicionales, repártelos a todos uno por uno, ¿de acuerdo?
+
+254
+00:26:14,077 --> 00:26:16,062
+¡Tres, dos, uno, ensayo!
+
+255
+00:27:11,411 --> 00:27:12,836
+¿Por qué llamas a la puerta?
+
+256
+00:27:12,917 --> 00:27:14,842
+¿Estamos parados aquí para nada? ¿Quién eres?
+
+257
+00:27:14,922 --> 00:27:16,632
+Bueno, yo...
+
+258
+00:27:16,837 --> 00:27:18,517
+Tengo un pase de backstage...
+
+259
+00:27:18,617 --> 00:27:21,689
+...me dijeron que podía ver a Uğur Çolaktaş si quería.
+
+260
+00:27:21,770 --> 00:27:23,637
+El Sr. Uğur está ocupado ahora mismo.
+
+261
+00:27:24,549 --> 00:27:25,549
+¿Sí?
+
+262
+00:27:25,630 --> 00:27:28,085
+Tiene un pase de backstage y dijo que quiere verlo.
+
+263
+00:27:30,711 --> 00:27:31,916
+Pasa, querida.
+
+264
+00:27:41,813 --> 00:27:43,569
+Hola, ¿sí, hermano?
+
+265
+00:27:45,020 --> 00:27:49,469
+Soy una gran admiradora tuya. Estoy tan emocionada ahora mismo que ni siquiera puedo describírtelo.
+
+266
+00:27:52,110 --> 00:27:55,280
+Iba a decirte que no te emociones, pero suelen ser así.
+
+267
+00:27:55,446 --> 00:27:57,286
+Estoy muy emocionada ahora mismo.
+
+268
+00:28:00,352 --> 00:28:01,952
+Cálmate un poco.
+
+269
+00:28:02,862 --> 00:28:07,602
+¿Es este comportamiento apropiado para una chica tan hermosa y atractiva como tú?
+
+270
+00:28:13,054 --> 00:28:16,320
+¿Te has avergonzado porque dije atractiva?
+
+271
+00:28:18,163 --> 00:28:19,318
+Chica rebelde.
+
+272
+00:28:22,831 --> 00:28:25,248
+Será mejor que me vaya.
+
+273
+00:28:25,390 --> 00:28:27,881
+Espera, acabas de llegar, ¿a dónde vas?
+
+274
+00:28:29,165 --> 00:28:31,618
+Déjame darte un poco de agua para calmar tu emoción.
+
+275
+00:28:40,206 --> 00:28:43,618
+Y si quieres, podemos ir a mi casa después de esto.
+
+276
+00:28:44,852 --> 00:28:46,800
+Y podrás calmar tu emoción en mi casa un poco.
+
+277
+00:28:55,187 --> 00:28:57,854
+¡Quién te crees que eres, entrando así en mi habitación!
+
+278
+00:28:58,320 --> 00:29:00,618
+¡Te estoy hablando a ti! ¡Seguridad!
+
+279
+00:29:01,840 --> 00:29:02,840
+¡Seguridad!
+
+280
+00:29:03,131 --> 00:29:05,543
+Te traje esa agua, Sr. Uğur.
+
+281
+00:29:06,265 --> 00:29:07,560
+La preparé yo misma.
+
+282
+00:29:07,711 --> 00:29:08,824
+¿Quién eres?
+
+283
+00:29:09,800 --> 00:29:12,640
+¿Eres el guardaespaldas de Uğur Çolaktaş?
+
+284
+00:29:12,918 --> 00:29:14,129
+Desde hace cuatro años.
+
+285
+00:29:14,408 --> 00:29:16,880
+Pregunté quién eres, no te había visto antes.
+
+286
+00:29:17,036 --> 00:29:20,480
+Así que sabes todo lo que hace Uğur, ¿verdad?
+
+287
+00:29:20,947 --> 00:29:23,457
+Así es. Él va a la tumba, yo voy a la tumba.
+
+288
+00:29:27,200 --> 00:29:28,880
+Entonces, ve tú a la tumba primero.
+
+289
+00:29:29,280 --> 00:29:30,280
+¡Maldita sea!
+
+290
+00:29:33,344 --> 00:29:35,165
+¡Ayuda! ¿Hay alguien ahí?
+
+291
+00:29:35,720 --> 00:29:36,720
+¡Maldita sea!
+
+292
+00:29:37,840 --> 00:29:40,630
+¿Hay alguien ahí? ¡Ayuda! ¿Hay alguien ahí?
+
+293
+00:29:57,098 --> 00:30:00,533
+¡Por favor, déjame ir, por favor, déjame ir!
+
+294
+00:30:05,219 --> 00:30:07,263
+Mira, podemos hacer un trato.
+
+295
+00:30:08,300 --> 00:30:09,859
+Tengo mucho dinero.
+
+296
+00:30:16,590 --> 00:30:19,083
+No sé cuánto se cumplen mis plegarias, pero...
+
+297
+00:30:20,135 --> 00:30:24,208
+...cada minuto que pases en el infierno, los ángeles del tormento te torturarán...
+
+298
+00:30:58,038 --> 00:31:00,615
+Orden 749 completada.
+
+299
+00:31:27,840 --> 00:31:29,615
+Descansarán dentro por un tiempo.
+
+300
+00:31:29,892 --> 00:31:31,492
+Será mejor que te vayas a casa.
+
+301
+00:31:35,106 --> 00:31:37,006
+Y enamórate de alguien de tu propia edad.
+
+302
+00:31:37,799 --> 00:31:40,200
+Y no actúes a espaldas de tu familia.
+
+303
+00:33:08,382 --> 00:33:13,053
+Caner Ayvazoğlu. 36 años, reside en Kuruçeşme, Estambul.
+
+304
+00:33:13,715 --> 00:33:18,297
+Su profesión conocida, experto en hardware y software informático.
+
+305
+00:33:19,220 --> 00:33:23,376
+Estado de amenaza: intruso digital y posible brecha de seguridad.
+
+306
+00:33:24,983 --> 00:33:29,891
+Probabilidad de malversación de fondos e información confidencial.
+
+307
+00:33:32,716 --> 00:33:33,766
+Te escucho.
+
+308
+00:33:35,034 --> 00:33:37,582
+Se apoderó de parte de mi información privada junto con sus pruebas...
+
+309
+00:33:37,663 --> 00:33:39,201
+...y la malversó.
+
+310
+00:33:39,647 --> 00:33:42,325
+Y una cantidad considerable de mi dinero desapareció del sistema.
+
+311
+00:33:42,765 --> 00:33:43,765
+¿Pruebas?
+
+312
+00:33:44,733 --> 00:33:46,035
+No hay ninguna.
+
+313
+00:33:46,633 --> 00:33:50,281
+Pero déjeme decirle,
+este hombre solía trabajar para mi empresa.
+
+314
+00:33:50,426 --> 00:33:53,032
+Un día, lo regañé severamente
+delante de todos.
+
+315
+00:33:53,133 --> 00:33:54,573
+Le insulté y de todo.
+
+316
+00:33:54,772 --> 00:33:58,075
+Así que me dijo: «Espera a que llegue tu día»,
+y luego se fue hecho una furia.
+
+317
+00:33:58,780 --> 00:34:01,930
+Luego lo pillé varias veces observándome
+frente a la empresa.
+
+318
+00:34:02,276 --> 00:34:04,307
+Estoy seguro, definitivamente era él.
+
+319
+00:34:04,913 --> 00:34:06,767
+¿Y qué tiene que ver nada de esto con nosotros?
+
+320
+00:34:07,319 --> 00:34:09,783
+- ¿Cómo que no es asunto nuestro?
+- En pocas palabras, ¿qué tiene que ver con nosotros?
+
+321
+00:34:11,832 --> 00:34:15,143
+自由¿Acaso no es mi dinero, hermano?
+¿Vine aquí para nada?
+
+322
+00:34:17,372 --> 00:34:18,514
+Nuestro sistema de justicia...
+
+323
+00:34:18,595 --> 00:34:21,592
+...no funciona con base en "pago por servicio",
+señor.
+
+324
+00:34:21,740 --> 00:34:24,298
+Si solo nos importara
+la satisfacción financiera...
+
+325
+00:34:24,379 --> 00:34:26,979
+...ni una sola persona estaría viva
+en este país, incluyéndolo a usted.
+
+326
+00:34:27,701 --> 00:34:30,140
+No necesito a alguien con el potencial de cometer un delito...
+
+327
+00:34:30,580 --> 00:34:32,945
+...necesito a alguien que realmente haya cometido un delito.
+
+328
+00:34:33,046 --> 00:34:38,023
+Para inclinar la balanza,
+tiene que darme algo más pesado.
+
+329
+00:35:08,273 --> 00:35:10,645
+Solicitud 754 aceptada.
+
+330
+00:36:03,934 --> 00:36:05,800
+Entrégale la solicitud al Novato 03.
+
+331
+00:36:18,712 --> 00:36:21,612
+Se bajará del autobús en dos minutos, señor.
+
+332
+00:37:55,520 --> 00:37:57,200
+Odio este lugar.
+
+333
+00:37:57,521 --> 00:37:59,157
+Nadie te está reteniendo, hermano.
+
+334
+00:38:05,487 --> 00:38:09,800
+Hombre, a veces digo que debería irme,
+¿qué hago aquí?
+
+335
+00:38:09,891 --> 00:38:14,120
+Luego me digo que no ganaré este dinero
+en ningún otro trabajo en lo que me queda de vida.
+
+336
+00:38:14,560 --> 00:38:15,560
+Por desgracia.
+
+337
+00:38:17,240 --> 00:38:20,133
+Trabajamos al borde de la muerte.
+Maldita sea...
+
+338
+00:38:51,786 --> 00:38:53,338
+El dinero no se gana fácilmente.
+
+339
+00:38:54,177 --> 00:38:56,669
+Caes demasiado rápido en las provocaciones de fuerzas externas,
+hermano.
+
+340
+00:38:56,750 --> 00:38:59,209
+Tienes que ver el panorama general,
+el panorama general.
+
+341
+00:38:59,315 --> 00:39:02,149
+Buen chiste, me he reído mucho.
+Vamos, sube, yo te cubro.
+
+342
+00:39:02,367 --> 00:39:03,809
+-Cuando estés listo.
+-De acuerdo.
+
+343
+00:39:08,485 --> 00:39:09,485
+Listo.
+
+344
+00:40:33,800 --> 00:40:36,080
+La mitad de estas personas
+son consideradas jóvenes.
+
+345
+00:40:38,407 --> 00:40:40,120
+Al final, no es culpa nuestra.
+
+346
+00:40:40,426 --> 00:40:41,952
+Lo que hacemos es legal.
+
+347
+00:40:43,559 --> 00:40:46,494
+Tienes tanta razón, tus palabras son totalmente ciertas,
+pero murieron antes de oír eso.
+
+348
+00:40:48,791 --> 00:40:51,000
+Explícale esta sensibilidad tuya
+a la bala que dispararon.
+
+349
+00:41:29,940 --> 00:41:31,620
+Odio este lugar.
+
+350
+00:43:04,201 --> 00:43:05,321
+¡Levántate, hombre, levántate!
+
+351
+00:43:06,103 --> 00:43:08,607
+Vamos a alimentar a los cuervos con su mierda, vamos.
+
+352
+00:43:08,698 --> 00:43:11,647
+Qué chistes tan bonitos haces
+tan temprano por la mañana.
+
+353
+00:43:11,728 --> 00:43:13,008
+¿Por qué no te subes a un escenario?
+
+354
+00:43:13,353 --> 00:43:15,539
+A las tres de la mañana,
+es lo mejor que puedo hacer, qué le vamos a hacer.
+
+355
+00:43:21,946 --> 00:43:24,748
+Vale, ya estamos despiertos,
+¿por qué sigues encima de mí?
+
+356
+00:43:33,800 --> 00:43:37,166
+Hermano, desde hace unas semanas,
+tu cabeza no está en lo que tiene que estar.
+
+357
+00:43:37,270 --> 00:43:38,710
+¿Está todo bien, hermano?
+
+358
+00:43:39,543 --> 00:43:40,720
+¿Qué quieres decir?
+
+359
+00:43:42,627 --> 00:43:46,006
+Te has preocupado demasiado
+con este caso de los niños rebeldes.
+
+360
+00:43:47,413 --> 00:43:49,685
+Mañana o pasado,
+tus ojos podrían cruzarse con los de uno de ellos...
+
+361
+00:43:49,765 --> 00:43:52,840
+...y tus brazos y piernas se congelarán.
+No queremos meternos en problemas.
+
+362
+00:43:56,739 --> 00:43:59,854
+Hermano, sal fuera
+y tómate un buen café...
+
+363
+00:43:59,935 --> 00:44:01,570
+...y yo me vestiré e iré, ¿trato?
+
+364
+00:44:21,494 --> 00:44:22,843
+Mierda de cuervo.
+
+365
+00:44:23,914 --> 00:44:24,914
+El cargamento...
+
+366
+00:44:27,455 --> 00:44:29,320
+Cuervo. Mierda de cuervo.
+
+367
+00:44:29,855 --> 00:44:30,945
+Mierda de cuervo.
+
+368
+00:44:31,026 --> 00:44:32,098
+¡'El hombre del sí'!
+
+369
+00:45:07,051 --> 00:45:08,398
+Pero aprende más rápido que tú.
+
+370
+00:45:08,479 --> 00:45:09,920
+¿De qué estás hablando tan temprano por la mañana?
+
+371
+00:45:10,008 --> 00:45:11,615
+¡Oye, mierda de cuervo!
+
+372
+00:45:14,913 --> 00:45:16,327
+-Mierda de cuervo.
+-Sí.
+
+373
+00:46:41,958 --> 00:46:42,985
+Hermano...
+
+374
+00:46:44,431 --> 00:46:46,545
+...que Dios te bendiga, pero...
+
+375
+00:46:48,041 --> 00:46:49,522
+¿Estaba bueno otra vez?
+
+376
+00:46:53,245 --> 00:46:55,226
+Hijo, no se trata de la comida...
+
+377
+00:46:55,967 --> 00:46:59,742
+...tienes que saber mirar a tu alrededor y descubrir.
+
+378
+00:47:01,260 --> 00:47:04,322
+El hombre vino, sacó su dinero
+y lo contó...
+
+379
+00:47:04,403 --> 00:47:07,376
+...y justo cuando iba a darlo, te vio y se confundió.
+
+380
+00:47:07,727 --> 00:47:10,071
+¿Este hombre no tiene hogar, o es un mendigo...
+
+381
+00:47:10,360 --> 00:47:13,561
+...o está en esta acera para hacer ejercicio? No lo sabía, quiero decir.
+
+382
+00:47:14,004 --> 00:47:17,930
+A Dios gracias, no necesitamos dinero, pero
+¿por qué despedir decepcionado a alguien que acude a nosotros, verdad?
+
+383
+00:47:30,400 --> 00:47:32,400
+Quieres decir que no debería ser una distracción,
+¿verdad?
+
+384
+00:47:35,213 --> 00:47:39,850
+Las visitas cortas son las mejores.
+Vamos, cuídate.
+
+385
+00:47:43,355 --> 00:47:46,800
+Escúchame,
+no te preocupes por esos disparos.
+
+386
+00:47:46,987 --> 00:47:48,401
+Mañana se aclarará todo.
+
+387
+00:50:12,950 --> 00:50:14,626
+No pude cumplir mi promesa.
+
+388
+00:50:15,866 --> 00:50:16,866
+No pude cumplirla.
+
