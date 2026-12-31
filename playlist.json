@@ -306,16 +306,21 @@
         "episodes": [
           {
             "episode": 1,
-            "video_url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/mtdrb1.m3u8",
-            "subtitle_url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/motdrb1.srt",
+            "video_url": "https://s9.goldenbridgeanalytics.space/rrb6b2zvwb7bv7/6u64or5h/play/sfiuc/master.txt",
+            "subtitle_url": "https://raw.githubusercontent.com/nomas67/Te-kilat/refs/heads/main/%C3%87%C4%B1rak%201.%20Sezon%201.%20B%C3%B6l%C3%BCm%20_%20Set%20Film%20izle-ar.srt",
             "subtitles": [
               {
                 "lang": "ar",
                 "label": "العربية",
-                "url": "https://github.com/nomas67/Te-kilat/raw/refs/heads/main/motdrb1.srt"
+                "url": "https://raw.githubusercontent.com/nomas67/Te-kilat/refs/heads/main/%C3%87%C4%B1rak%201.%20Sezon%201.%20B%C3%B6l%C3%BCm%20_%20Set%20Film%20izle-ar.srt"
+              },
+              {
+                "lang": "en",
+                "label": "الإنجليزية",
+                "url": "https://raw.githubusercontent.com/nomas67/Te-kilat/refs/heads/main/%C3%87%C4%B1rak%201.%20Sezon%201.%20B%C3%B6l%C3%BCm%20_%20Set%20Film%20izle-en.srt"
               }
             ],
-            "image_url": "https://b.top4top.io/p_3857ujk6e1.jpeg",
+            "image_url": "https://cms-tabii-public-image.tabii.com/int/webp/w600/q84/45527_0-0-1279-720.jpeg",
             "audio_url": "",
             "intro_start": "",
             "intro_end": "",
